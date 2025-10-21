@@ -1,0 +1,71 @@
+export const FormOptions = {
+  pileTypes: [
+    { value: 'drilled-shaft', label: 'Drilled Shaft' },
+    { value: 'driven-pile', label: 'Driven Pile' },
+    { value: 'auger-cast', label: 'Auger Cast Pile' },
+    { value: 'micropile', label: 'Micropile' },
+    { value: 'helical-pile', label: 'Helical Pile' },
+    { value: 'caisson', label: 'Caisson' },
+    { value: 'cfa', label: 'CFA (Continuous Flight Auger)' },
+    { value: 'secant-pile', label: 'Secant Pile' },
+    { value: 'sheet-pile', label: 'Sheet Pile' },
+    { value: 'other', label: 'Other' },
+  ],
+
+  installationMethods: [
+    { value: 'wet-method', label: 'Wet Method' },
+    { value: 'dry-method', label: 'Dry Method' },
+    { value: 'casing-method', label: 'Casing Method' },
+    { value: 'slurry-method', label: 'Slurry Method' },
+    { value: 'impact-driven', label: 'Impact Driven' },
+    { value: 'vibratory-driven', label: 'Vibratory Driven' },
+    { value: 'auger-drilling', label: 'Auger Drilling' },
+    { value: 'rotary-drilling', label: 'Rotary Drilling' },
+    { value: 'other', label: 'Other' },
+  ],
+
+  groutTypes: [
+    { value: 'neat-cement', label: 'Neat Cement Grout' },
+    { value: 'sand-cement', label: 'Sand-Cement Grout' },
+    { value: 'bentonite', label: 'Bentonite Grout' },
+    { value: 'chemical', label: 'Chemical Grout' },
+    { value: 'microfine-cement', label: 'Microfine Cement Grout' },
+    { value: 'epoxy', label: 'Epoxy Grout' },
+    { value: 'polyurethane', label: 'Polyurethane Grout' },
+    { value: 'other', label: 'Other' },
+  ],
+
+  weatherConditions: [
+    { value: 'sunny', label: 'Sunny' },
+    { value: 'partly-cloudy', label: 'Partly Cloudy' },
+    { value: 'cloudy', label: 'Cloudy' },
+    { value: 'rainy', label: 'Rainy' },
+    { value: 'snowy', label: 'Snowy' },
+    { value: 'windy', label: 'Windy' },
+    { value: 'foggy', label: 'Foggy' },
+  ],
+
+  testTypes: [
+    { value: 'pit', label: 'PIT (Pile Integrity Test)' },
+    { value: 'csl', label: 'CSL (Cross-hole Sonic Logging)' },
+    { value: 'thermal', label: 'TIP (Thermal Integrity Profiling)' },
+    { value: 'static-load', label: 'Static Load Test' },
+    { value: 'dynamic-load', label: 'Dynamic Load Test' },
+    { value: 'osterberg', label: 'Osterberg Cell Test' },
+    { value: 'grout-cube', label: 'Grout Cube Test' },
+    { value: 'slump', label: 'Slump Test' },
+  ],
+
+  deficiencyTypes: [
+    { value: 'alignment', label: 'Alignment Issue' },
+    { value: 'integrity', label: 'Integrity Defect' },
+    { value: 'concrete-quality', label: 'Concrete Quality' },
+    { value: 'reinforcement', label: 'Reinforcement Issue' },
+    { value: 'cutoff-elevation', label: 'Cut-off Elevation' },
+    { value: 'necking', label: 'Necking' },
+    { value: 'bulging', label: 'Bulging' },
+    { value: 'contamination', label: 'Contamination' },
+    { value: 'voids', label: 'Voids/Honeycombing' },
+    { value: 'other', label: 'Other' },
+  ],
+};
